@@ -37,9 +37,9 @@ Antimicrobial peptide design with conditional ProtGPT3 and LoRA. 2nd place, Neur
 
 Generative models and hierarchical screening of DNAzyme catalytic cores. [ICML 2026 Workshop](https://openreview.net/forum?id=XqF6XJ6dOG).
 
-`███████████░░░░░░░░░` **55%**
+`███████████████░░░░░` **74%**
 
-**6 of 11** commits
+**14 of 19** commits
 
 </td>
 <td width="50%" valign="top">
